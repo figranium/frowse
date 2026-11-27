@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/frowse">npm</a> •
-  <a href="https://pypi.org/project/frowse/">PyPI</a> •
-  <a href="https://github.com/figranium/folate">Folate</a> •
+  <a href="https://www.npmjs.com/package/frowse">npm</a> ·
+  <a href="https://pypi.org/project/frowse/">PyPI</a> ·
+  <a href="https://github.com/figranium/folate">Folate</a> ·
+  <a href="https://github.com/figranium/androidfolate">AndroidFolate</a> ·
   <a href="https://github.com/figranium/frowse/blob/main/LICENSE">Apache 2.0</a>
 </p>
 
@@ -33,6 +34,7 @@ Instead of dumping full accessibility trees or hundreds of `@eN` element referen
 * **Natural-Language Folate Grounding** — Pass plain descriptions directly to `click`, `fill`, `type`, `select`, `hover`, `check`, `get`, or `wait` (e.g. `frowse click "Run Search button"`), or inspect ranked matches with `frowse query`.
 * **Persistent Session Daemon** — Keeps headless Chromium and the quantized `folate-int8` ONNX model warm in memory across CLI calls via per-session Unix sockets (`--session <name>`).
 * **Drop-In `agent-browser` Compatibility** — Exposes both `frowse` and `agent-browser` CLI binaries, supports `--json`, `--headed`, `--cdp`, `--refs` (`@e1`, `@e2`), tabs, iframes, cookies, storage, dialogs, and screenshots.
+* **Optional `AndroidDriver` *(Upcoming — January 2027)*** — An opt-in Android backend plugin (not automatically installed with the base browser package) that pairs Frowse's compact tree snapshots and session daemon with [AndroidFolate](https://github.com/figranium/androidfolate) over ADB for physical devices and desktop emulators.
 
 ---
 
@@ -181,9 +183,9 @@ Independent subagent runs with **Gemini 4 Hydrogen Medium** in **Antigravity Clo
 Frowse bundles four lightweight, bloat-free `SKILL.md` guides (`frowse`, `frowse-extract`, `frowse-auth`, `frowse-debug`) covering Folate prompting, bulk extraction handoff, auth/sessions, and debugging:
 
 ```bash
-frowse skills list                         # List bundled skills
-frowse skills show frowse                  # Print Folate prompting skill
-frowse skills install --target claude      # Install into .claude/skills/ (or agents, codex, cursor)
+frowse skills list                             # List bundled skills
+frowse skills show frowse                      # Print Folate prompting skill
+frowse skills install --target claude          # Install into .claude/skills/ (or agents, codex, cursor)
 ```
 
 ---
