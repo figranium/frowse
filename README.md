@@ -10,6 +10,8 @@
   <a href="https://github.com/figranium/frowse/blob/main/LICENSE">Apache 2.0</a>
 </p>
 
+[![Top Launch of the Week on LaunchIndex](https://launchindex.io/badge/frowse.svg)](https://launchindex.io/tool/frowse)
+
 <p align="center">
   A drop-in replacement for <code>agent-browser</code> that pairs ultra-lightweight DOM summaries with local <a href="https://github.com/figranium/folate">Folate</a> neural DOM grounding—cutting agent token costs by up to 90%+ per step.
 </p>
